@@ -1,0 +1,10 @@
+# Required dependencies
+Pillow>=10.0.0
+
+# Optional dependencies
+pyttsx3>=2.90  # For text-to-speech (voice features)
+requests>=2.30  # For LLM API calls
+SpeechRecognition>=3.14  # For audio capture and recognition
+pyaudio>=0.2.14  # For microphone access
+pocketsphinx>=0.1  # For offline speech recognition
+pyinstaller>=6.0.0  # For creating executables
